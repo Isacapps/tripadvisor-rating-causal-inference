@@ -33,6 +33,7 @@ TripAdvisor rounds the average score to the nearest half bubble. Hotels just bel
 ## Files
 
 - `hotel_rating_matching.R`: full analysis
+- `presentation.pdf`: project slides, updated with the corrected results
 - `images/`: figures created by the script
 - `data/tripadvisor_hotels_rome.xlsx`: dataset
 
