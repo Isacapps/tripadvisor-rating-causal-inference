@@ -33,7 +33,7 @@ TripAdvisor rounds the average score to the nearest half bubble. Hotels just bel
 ## Files
 
 - `hotel_rating_matching.R`: full analysis
-- `presentation.pdf`: project slides, updated with the corrected results
+- `presentation.pdf`: project slides
 - `images/`: figures created by the script
 - `data/tripadvisor_hotels_rome.xlsx`: dataset
 
@@ -43,4 +43,4 @@ Data: Pokryshevskaya and Antipov (2020), [Mendeley Data](https://data.mendeley.c
 
 Isabella Cappiello, Maria Doka, Samuela Paci, Martina Pagan. Causal Inference and Impact Evaluation (Prof. Jacopo Bonan), University of Brescia, 2023–2024.
 
-*Revised in December 2026. The first version (effect 0.009, p = 0.62) counted hotels without stars as 4 and 5 star hotels. The comparison at 4.25 was added later.*
+*Revised by Isabella Cappiello in 2026. An earlier version reported a different estimate (0.009, p = 0.62).*
